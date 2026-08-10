@@ -1,0 +1,559 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 110;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		C0D254CB302A3F4200A5337F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C0D254AC302A3F4000A5337F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C0D254B3302A3F4000A5337F;
+			remoteInfo = "Batch-45";
+		};
+		C0D254D5302A3F4200A5337F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C0D254AC302A3F4000A5337F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C0D254B3302A3F4000A5337F;
+			remoteInfo = "Batch-45";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		C0D254B4302A3F4000A5337F /* Batch-45.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Batch-45.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C0D254CA302A3F4200A5337F /* Batch-45Tests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Batch-45Tests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C0D254D4302A3F4200A5337F /* Batch-45UITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Batch-45UITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		C0D254DA302A3F4200A5337F /* Exceptions for "Batch-45" folder in "Batch-45" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = C0D254B3302A3F4000A5337F /* Batch-45 */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		C0D254B6302A3F4000A5337F /* Batch-45 */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				C0D254DA302A3F4200A5337F /* Exceptions for "Batch-45" folder in "Batch-45" target */,
+			);
+			path = "Batch-45";
+			sourceTree = "<group>";
+		};
+		C0D254CD302A3F4200A5337F /* Batch-45Tests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Batch-45Tests";
+			sourceTree = "<group>";
+		};
+		C0D254D7302A3F4200A5337F /* Batch-45UITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Batch-45UITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C0D254B1302A3F4000A5337F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		C0D254C7302A3F4200A5337F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		C0D254D1302A3F4200A5337F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C0D254AB302A3F4000A5337F = {
+			isa = PBXGroup;
+			children = (
+				C0D254B6302A3F4000A5337F /* Batch-45 */,
+				C0D254CD302A3F4200A5337F /* Batch-45Tests */,
+				C0D254D7302A3F4200A5337F /* Batch-45UITests */,
+				C0D254B5302A3F4000A5337F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C0D254B5302A3F4000A5337F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C0D254B4302A3F4000A5337F /* Batch-45.app */,
+				C0D254CA302A3F4200A5337F /* Batch-45Tests.xctest */,
+				C0D254D4302A3F4200A5337F /* Batch-45UITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C0D254B3302A3F4000A5337F /* Batch-45 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C0D254DB302A3F4200A5337F /* Build configuration list for PBXNativeTarget "Batch-45" */;
+			buildPhases = (
+				C0D254B0302A3F4000A5337F /* Sources */,
+				C0D254B1302A3F4000A5337F /* Frameworks */,
+				C0D254B2302A3F4000A5337F /* Resources */,
+			);
+			buildRules = (
+			);
+			fileSystemSynchronizedGroups = (
+				C0D254B6302A3F4000A5337F /* Batch-45 */,
+			);
+			name = "Batch-45";
+			productName = "Batch-45";
+			productReference = C0D254B4302A3F4000A5337F /* Batch-45.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C0D254C9302A3F4200A5337F /* Batch-45Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C0D254E0302A3F4200A5337F /* Build configuration list for PBXNativeTarget "Batch-45Tests" */;
+			buildPhases = (
+				C0D254C6302A3F4200A5337F /* Sources */,
+				C0D254C7302A3F4200A5337F /* Frameworks */,
+				C0D254C8302A3F4200A5337F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C0D254CC302A3F4200A5337F /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				C0D254CD302A3F4200A5337F /* Batch-45Tests */,
+			);
+			name = "Batch-45Tests";
+			productName = "Batch-45Tests";
+			productReference = C0D254CA302A3F4200A5337F /* Batch-45Tests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		C0D254D3302A3F4200A5337F /* Batch-45UITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C0D254E3302A3F4200A5337F /* Build configuration list for PBXNativeTarget "Batch-45UITests" */;
+			buildPhases = (
+				C0D254D0302A3F4200A5337F /* Sources */,
+				C0D254D1302A3F4200A5337F /* Frameworks */,
+				C0D254D2302A3F4200A5337F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C0D254D6302A3F4200A5337F /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				C0D254D7302A3F4200A5337F /* Batch-45UITests */,
+			);
+			name = "Batch-45UITests";
+			productName = "Batch-45UITests";
+			productReference = C0D254D4302A3F4200A5337F /* Batch-45UITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C0D254AC302A3F4000A5337F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					C0D254B3302A3F4000A5337F = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					C0D254C9302A3F4200A5337F = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = C0D254B3302A3F4000A5337F;
+					};
+					C0D254D3302A3F4200A5337F = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = C0D254B3302A3F4000A5337F;
+					};
+				};
+			};
+			buildConfigurationList = C0D254AF302A3F4000A5337F /* Build configuration list for PBXProject "Batch-45" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C0D254AB302A3F4000A5337F;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = C0D254B5302A3F4000A5337F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C0D254B3302A3F4000A5337F /* Batch-45 */,
+				C0D254C9302A3F4200A5337F /* Batch-45Tests */,
+				C0D254D3302A3F4200A5337F /* Batch-45UITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C0D254B2302A3F4000A5337F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		C0D254C8302A3F4200A5337F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		C0D254D2302A3F4200A5337F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C0D254B0302A3F4000A5337F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		C0D254C6302A3F4200A5337F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		C0D254D0302A3F4200A5337F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C0D254CC302A3F4200A5337F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C0D254B3302A3F4000A5337F /* Batch-45 */;
+			targetProxy = C0D254CB302A3F4200A5337F /* PBXContainerItemProxy */;
+		};
+		C0D254D6302A3F4200A5337F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C0D254B3302A3F4000A5337F /* Batch-45 */;
+			targetProxy = C0D254D5302A3F4200A5337F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		C0D254DC302A3F4200A5337F /* Debug configuration for PBXNativeTarget "Batch-45" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Batch-45/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.shobhakar.Batch-45";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C0D254DD302A3F4200A5337F /* Release configuration for PBXNativeTarget "Batch-45" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Batch-45/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.shobhakar.Batch-45";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C0D254DE302A3F4200A5337F /* Debug configuration for PBXProject "Batch-45" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		C0D254DF302A3F4200A5337F /* Release configuration for PBXProject "Batch-45" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C0D254E1302A3F4200A5337F /* Debug configuration for PBXNativeTarget "Batch-45Tests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.shobhakar.Batch-45Tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Batch-45.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Batch-45";
+			};
+			name = Debug;
+		};
+		C0D254E2302A3F4200A5337F /* Release configuration for PBXNativeTarget "Batch-45Tests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.shobhakar.Batch-45Tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Batch-45.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Batch-45";
+			};
+			name = Release;
+		};
+		C0D254E4302A3F4200A5337F /* Debug configuration for PBXNativeTarget "Batch-45UITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.shobhakar.Batch-45UITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Batch-45";
+			};
+			name = Debug;
+		};
+		C0D254E5302A3F4200A5337F /* Release configuration for PBXNativeTarget "Batch-45UITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.shobhakar.Batch-45UITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Batch-45";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C0D254AF302A3F4000A5337F /* Build configuration list for PBXProject "Batch-45" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C0D254DE302A3F4200A5337F /* Debug configuration for PBXProject "Batch-45" */,
+				C0D254DF302A3F4200A5337F /* Release configuration for PBXProject "Batch-45" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		C0D254DB302A3F4200A5337F /* Build configuration list for PBXNativeTarget "Batch-45" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C0D254DC302A3F4200A5337F /* Debug configuration for PBXNativeTarget "Batch-45" */,
+				C0D254DD302A3F4200A5337F /* Release configuration for PBXNativeTarget "Batch-45" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		C0D254E0302A3F4200A5337F /* Build configuration list for PBXNativeTarget "Batch-45Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C0D254E1302A3F4200A5337F /* Debug configuration for PBXNativeTarget "Batch-45Tests" */,
+				C0D254E2302A3F4200A5337F /* Release configuration for PBXNativeTarget "Batch-45Tests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		C0D254E3302A3F4200A5337F /* Build configuration list for PBXNativeTarget "Batch-45UITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C0D254E4302A3F4200A5337F /* Debug configuration for PBXNativeTarget "Batch-45UITests" */,
+				C0D254E5302A3F4200A5337F /* Release configuration for PBXNativeTarget "Batch-45UITests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C0D254AC302A3F4000A5337F /* Project object */;
+	validationLevel = 1;
+}

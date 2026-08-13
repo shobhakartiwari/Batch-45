@@ -12,7 +12,6 @@ class LoginViewController: UIViewController {
     // MARK: - Property
     
     var receivedText: String?
-    
     override func viewDidLoad() {
         super.viewDidLoad()
         print("Received text: \(receivedText ?? "")")

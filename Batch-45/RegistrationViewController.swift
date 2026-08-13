@@ -35,10 +35,7 @@ class RegistrationViewController: UIViewController {
         }
     }
     
-    
     @IBAction func createButtonAction(_ sender: Any) {
-        print("create account button tapped")
-        
         if validateUserName() {
             print("valid user name")
             navigateToLogin()

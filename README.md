@@ -1,0 +1,3 @@
+Application name : AppTel 1.0 
+Tech Stack : Swift, iOS, Xcode 27.0
+....
